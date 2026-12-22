@@ -1,0 +1,57 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.pyre/
+.hypothesis/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.tox/
+.nox/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Coverage reports
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Local environment configuration
+.env
+.env.*
+!.env.example
+!.env.template
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Research data is local except for these versioned CSV inputs.
+/data/*
+!/data/aggr.csv
+!/data/mean_input_tokens.csv
+!/data/mean_output_tokens.csv
+
+# Experiment directories are local only.
+/experiment
+
+report/
+/task/
+/doc
+/AGENTS.md
+/research-plan.md
+
+/tmp

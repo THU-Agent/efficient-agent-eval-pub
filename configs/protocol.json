@@ -1,0 +1,39 @@
+{
+  "sha256_lf": {
+    "aggr.csv": "989192e4b661dab826831839b69474b3f0537a729635ded9e511f7135dc03681",
+    "mean_input_tokens.csv": "dd9352210c8854d9d6cbeaa536cd7f24b650ae79459912e247fa602b31d9d78a",
+    "mean_output_tokens.csv": "b6b7cad47e283f47b6055cdcff0b8005e2c9daa45d0b1ddf0fce90eca749a228"
+  },
+  "train_datasets": ["mmlu_pro_nonstem", "livecodebench", "aime_midlate"],
+  "train_models": [
+    "glm-5.3-flash", "dashscope.qwen3.8-flash",
+    "dashscope.deepseek-v4-flash-0731", "dashscope.deepseek-v4.1-flash"
+  ],
+  "test_models": [
+    "modelA", "dashscope.glm-5.3", "modelB",
+    "MiniMax-M3.1-Flash", "dashscope.qwen3.7-flash"
+  ],
+  "budgets": [8, 16, 32, 64, 128],
+  "cost_targets": [10, 25, 100],
+  "paths": 256,
+  "ts_paths": 2048,
+  "block_size": 8,
+  "selection": {
+    "dimensions": [8, 16, 32],
+    "initial_dimension": 8,
+    "rounds": 3,
+    "k0": [32, 48, 64, 96, 128],
+    "warm_paths": 8,
+    "cold_paths": 32,
+    "baseline_paths": 256
+  },
+  "seeds": {
+    "warm": {"stream": 240000, "development": 1180101, "test": 1182101, "confirmation": 1184101},
+    "cold": {"stream": 129000, "development": 1290101, "test": 1292101, "confirmation": 1294101},
+    "baseline_selection": 1300101,
+    "cost_search": 1232301,
+    "cost_confirmation": 1233301,
+    "ts_cost_search": 1242301,
+    "ts_cost_confirmation": 1243301
+  }
+}

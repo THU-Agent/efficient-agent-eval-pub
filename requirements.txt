@@ -1,0 +1,5 @@
+# Tested together on CPython 3.11.
+numpy==2.4.6
+scipy==1.17.1
+numba==0.68.1
+llvmlite==0.50.0
