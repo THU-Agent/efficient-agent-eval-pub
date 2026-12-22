@@ -1,0 +1,52 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.pyre/
+.hypothesis/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.tox/
+.nox/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Coverage reports
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Local environment configuration
+.env
+.env.*
+!.env.example
+!.env.template
+/examples/api.py
+/examples/terminal_bench_v4_1/model.py
+/examples/swe_bench_lite/model.py
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Research data and experiment directories are local only.
+/data
+/experiment
+/exp
+
+# Archived reports are local only.
+/report/**/archive/
+/examples/terminal_bench_v4_1/assets/histories.json

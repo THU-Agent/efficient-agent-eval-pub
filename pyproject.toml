@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "efficient-agent-eval"
+version = "0.1.0"
+description = "Fixed-budget model evaluation with MMNA, joint IRT fitting and predictable sampling weights"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.22", "scipy>=1.9", "numba>=0.57"]
+
+[project.optional-dependencies]
+examples = ["datasets>=2.14", "socksio"]
+
+[tool.setuptools]
+packages = ["efficient_eval", "efficient_eval.solver", "efficient_eval.solver.mmna", "efficient_eval.sampler"]
+package-dir = {efficient_eval = "."}
+include-package-data = false

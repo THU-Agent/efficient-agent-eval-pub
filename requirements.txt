@@ -1,0 +1,19 @@
+# Full repository environment; Python 3.12+ is required by Harbor.
+# Install from the repository root: python -m pip install -r requirements.txt
+-e .
+
+# Core evaluation library.
+numpy>=1.22
+scipy>=1.9
+numba>=0.57
+
+# Dataset loading and SOCKS proxy support.
+datasets>=2.14
+socksio
+
+# Terminal-Bench 4.1, including its default Modal backend.
+harbor[modal]==0.28.0
+
+# SWE-bench Lite agent and official evaluator.
+mini-swe-agent==2.4.6
+swebench==4.1.0
